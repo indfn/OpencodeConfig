@@ -12,7 +12,7 @@ git clone <this-repo> ~/Documents/OpencodeConfig && cd ~/Documents/OpencodeConfi
 
 Paste this into opencode to have it set everything up for you:
 
-> Clone https://github.com/YOUR_USERNAME/OpencodeConfig to ~/Documents/OpencodeConfig, then run the install.sh script from that directory. It will copy all skills, agents, hooks, commands, and GSD core files to ~/.config/opencode/. After that, merge the MCP servers from config/opencode.json.example into my ~/.config/opencode/opencode.json — I need context7 (https://mcp.context7.com/mcp) and parallel-search (https://search.parallel.ai/mcp) added to the "mcp" block. Get me the API keys from the example file placeholders and let me fill them in.
+> Clone https://github.com/indfn/OpencodeConfig to ~/Documents/OpencodeConfig, then run the install.sh script from that directory. It will copy all skills, agents, hooks, commands, and GSD core files to ~/.config/opencode/. After that, merge the MCP servers from config/opencode.json.example into my ~/.config/opencode/opencode.json — I need context7 (https://mcp.context7.com/mcp) and parallel-search (https://search.parallel.ai/mcp) added to the "mcp" block. Get me the API keys from the example file placeholders and let me fill them in.
 
 ## What's Included
 
@@ -80,9 +80,6 @@ Then add the MCP servers to your `~/.config/opencode/opencode.json`:
       "type": "remote",
       "url": "https://search.parallel.ai/mcp",
       "oauth": false,
-      "headers": {
-        "Authorization": "Bearer YOUR_KEY_HERE"
-      },
       "enabled": true
     }
   }
