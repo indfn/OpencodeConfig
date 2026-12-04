@@ -1,3 +1,4 @@
+#[OUTDATED]
 # OpencodeConfig
 
 A curated collection of skills, agents, hooks, commands, and MCP servers for [opencode](https://opencode.ai).
